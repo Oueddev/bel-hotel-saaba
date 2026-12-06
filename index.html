@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BEL HÔTEL SAABA — Hôtel à Saaba, Ouagadougou</title>
+<meta name="description" content="BEL HÔTEL SAABA, hôtel à Saaba, Ouagadougou. Réservation directe sur WhatsApp, sans commission. Tarifs sur demande.">
+<meta property="og:title" content="BEL HÔTEL SAABA — Hôtel à Saaba">
+<meta property="og:description" content="Un hôtel à Saaba, sur l'axe route de Fada. Réservation directe sur WhatsApp, sans commission.">
+<meta property="og:image" content="facade.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#fbf7ef; --sage:#a9b89e; --sage-dark:#6f8168; --sand:#dcC59c; --violet:#6b4e8c;
+  --ink:#2f3a32; --muted:#6c7568; --line:#e3dcc9;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.site{position:sticky;top:0;z-index:20;background:rgba(251,247,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-size:19px;letter-spacing:.02em;text-decoration:none}
+.brand span.dot{width:11px;height:11px;border-radius:50%;background:var(--violet);display:inline-block}
+nav a{margin-left:18px;text-decoration:none;font-size:14px;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:0;align-items:stretch;border-bottom:1px solid var(--line)}
+.hero .txt{padding:64px 0 56px;padding-right:40px}
+.eyebrow{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--violet);border:1px solid var(--violet);border-radius:999px;padding:5px 12px;margin-bottom:22px}
+.hero h1{font-size:clamp(34px,5vw,56px)}
+.hero p.lead{margin:18px 0 26px;color:var(--muted);font-size:17px;max-width:44ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 20px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;border:1px solid transparent;transition:.2s}
+.btn.primary{background:var(--violet);color:#fff}
+.btn.primary:hover{background:#59407a}
+.btn.ghost{border-color:var(--sage-dark);color:var(--sage-dark)}
+.btn.ghost:hover{background:rgba(111,129,104,.09)}
+.hero .shot{position:relative;background:var(--sage);min-height:420px}
+.hero .shot img{width:100%;height:100%;object-fit:cover;display:block;min-height:420px}
+.cred{position:absolute;bottom:8px;right:10px;font-size:10px;color:rgba(255,255,255,.85);text-decoration:none}
+.strip{background:var(--sand);color:#3d3323}
+.strip .wrap{display:flex;gap:28px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:16px 20px;font-size:14px}
+.strip b{font-family:'Fraunces',serif;font-size:18px}
+section{padding:64px 0}
+h2.s{font-size:clamp(26px,3.4vw,36px);margin-bottom:12px}
+p.s{color:var(--muted);max-width:60ch;margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.card .tag{font-family:'Fraunces',serif;color:var(--sage-dark);font-size:15px;margin-top:14px;display:block}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.info{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.info .row{padding:16px 20px;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.info .row:last-child{border-bottom:0}
+.info .k{min-width:96px;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.map{display:block;border-radius:18px;border:1px solid var(--line);background:var(--sage);color:#fff;text-decoration:none;padding:34px;text-align:center}
+.map b{font-family:'Fraunces',serif;font-size:22px;display:block;margin-bottom:6px}
+.cta{background:var(--sage);color:#22301f;border-radius:22px;padding:40px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta h2{font-size:clamp(24px,3vw,32px)}
+.cta p{margin:8px 0 0;color:#3f4a3a}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+.warn{margin-top:18px;font-size:12px;color:#8a7a5c;background:#fdf3dd;border:1px solid #ecd9ae;border-radius:12px;padding:12px 14px}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr}
+  .hero .txt{padding:44px 0 32px;padding-right:0}
+  .hero .shot{min-height:0}
+  .hero .shot img{min-height:260px;height:auto}
+  .grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  nav{display:none}
+  section{padding:46px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="dot"></span>BEL HÔTEL <span style="font-weight:400;opacity:.6">SAABA</span></a>
+    <nav>
+      <a href="#hotel">L'hôtel</a>
+      <a href="#sejour">Séjour</a>
+      <a href="#trouver">Où nous trouver</a>
+      <a href="#reserver">Réserver</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div class="txt">
+        <span class="eyebrow">Saaba · Ouagadougou</span>
+        <h1>Un hôtel à Saaba, sur la route de Fada.</h1>
+        <p class="lead">BEL HÔTEL SAABA vous accueille dans un bâtiment de quatre niveaux, au calme, à quelques minutes du centre de Saaba. Réservation directe, sans commission.</p>
+        <div class="btns">
+          <a class="btn primary" href="https://wa.me/22667913552?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20chambre%20au%20BEL%20H%C3%94TEL%20SAABA." target="_blank" rel="noopener">Réserver sur WhatsApp</a>
+          <a class="btn ghost" href="#sejour">Voir le séjour</a>
+        </div>
+      </div>
+      <div class="shot">
+        <img src="facade.jpg" alt="Façade du BEL HÔTEL SAABA, bâtiment de quatre niveaux vert sauge et ocre">
+        <a class="cred" href="https://maps.google.com/?cid=11119439592681532769" target="_blank" rel="noopener">Photo : Google Maps</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="wrap">
+      <div><b>4,0 / 5</b> · 46 avis Google</div>
+      <div>Ouvert toute l'année</div>
+      <div>Réservation directe au <a href="tel:+22667913552">67 91 35 52</a></div>
+    </div>
+  </div>
+
+  <section id="hotel">
+    <div class="wrap">
+      <h2 class="s">L'hôtel</h2>
+      <p class="s">BEL HÔTEL SAABA est un hôtel de Saaba, commune au nord-est de Ouagadougou, sur l'axe de la route de Fada. Le bâtiment compte quatre niveaux, une façade vert sauge soulignée d'ocre et des chambres sur plusieurs étages.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Au calme</h3>
+          <p>À l'écart du centre-ville, dans une rue de Saaba, avec un accès direct depuis la route de Fada.</p>
+        </div>
+        <div class="card">
+          <h3>Réservation directe</h3>
+          <p>Vous écrivez sur WhatsApp, vous recevez la disponibilité et le tarif du jour. Aucune commission, aucun intermédiaire.</p>
+        </div>
+        <div class="card">
+          <h3>Sur place</h3>
+          <p>Réception et accueil dans le bâtiment principal. Les services et équipements sont à confirmer avec l'établissement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sejour" style="background:#f4efe2;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <h2 class="s">Le séjour</h2>
+      <p class="s">Les tarifs sont communiqués directement par l'hôtel, selon la période et la durée du séjour. Nous n'affichons aucun prix qui n'ait été confirmé par l'établissement.</p>
+      <div class="grid">
+        <div class="card"><h3>Nuitée</h3><p>Chambre pour une ou deux personnes, selon disponibilité.</p><span class="tag">Tarif sur demande</span></div>
+        <div class="card"><h3>Séjour court</h3><p>Deux nuits ou plus, pour un déplacement professionnel ou familial à Ouagadougou.</p><span class="tag">Tarif sur demande</span></div>
+        <div class="card"><h3>Groupe</h3><p>Plusieurs chambres pour un événement, un mariage ou une mission à Saaba.</p><span class="tag">Tarif sur demande</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trouver">
+    <div class="wrap">
+      <h2 class="s">Où nous trouver</h2>
+      <p class="s">Saaba, Ouagadougou, à quelques minutes du carrefour de Saaba par la route de Fada.</p>
+      <div class="split">
+        <div class="info">
+          <div class="row"><span class="k">Adresse</span><span>Saaba, Ouagadougou, Burkina Faso<br><small style="color:var(--muted)">9HVC+G63</small></span></div>
+          <div class="row"><span class="k">Téléphone</span><span><a href="tel:+22667913552">+226 67 91 35 52</a></span></div>
+          <div class="row"><span class="k">WhatsApp</span><span><a href="https://wa.me/22667913552" target="_blank" rel="noopener">Écrire à l'hôtel</a></span></div>
+          <div class="row"><span class="k">Accès</span><span>Route de Fada, direction Saaba</span></div>
+        </div>
+        <a class="map" href="https://www.google.com/maps/place/?q=place_id:ChIJA3BwdCu5Lg4RYW0yb2UvUJo" target="_blank" rel="noopener">
+          <b>Ouvrir dans Google Maps</b>
+          Itinéraire depuis votre position
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="reserver">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>Réserver une chambre</h2>
+          <p>Écrivez directement à l'hôtel : dates, nombre de personnes, réponse avec le tarif du jour.</p>
+        </div>
+        <a class="btn primary" href="https://wa.me/22667913552?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20chambre%20au%20BEL%20H%C3%94TEL%20SAABA." target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+      </div>
+      <div class="warn">Maquette non officielle, réalisée par Massoud Ouédraogo, développeur à Ouagadougou. Les tarifs, services et équipements doivent être confirmés par l'établissement avant publication.</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>BEL HÔTEL SAABA · Saaba, Ouagadougou · <a href="tel:+22667913552">67 91 35 52</a></div>
+    <div>Maquette — <a href="https://wa.me/22657857714" target="_blank" rel="noopener">Massoud Ouédraogo</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
